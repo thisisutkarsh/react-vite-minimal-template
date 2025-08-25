@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply m-0 bg-white text-gray-900 dark:bg-neutral-900 dark:text-white font-sans;
+  }
+}
